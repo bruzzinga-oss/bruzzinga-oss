@@ -14,37 +14,37 @@
 
 ### 🎮 Nível Geral
 ```
-████████░░ 80% - Iniciante Avançado
-XP: 8,500 / 10,000
+░░░░░░░░░░░░ 0% - Iniciante
+XP: 0 / 10,000
 ```
 
 ### 💡 Habilidades Técnicas
 
 | Habilidade | Nível | Progresso | Badge |
 |-----------|-------|-----------|-------|
-| **Python** | ⭐⭐⭐⭐ | ████████░░ 80% | 🐍 |
-| **JavaScript** | ⭐⭐⭐ | ██████░░░░ 60% | 🔶 |
-| **HTML/CSS** | ⭐⭐⭐⭐ | ████████░░ 80% | 🎨 |
-| **Git/GitHub** | ⭐⭐⭐⭐ | ████████░░ 85% | 🔀 |
-| **SQL** | ⭐⭐⭐ | ██████░░░░ 65% | 🗄️ |
-| **React** | ⭐⭐ | ████░░░░░░ 40% | ⚛️ |
-| **Lógica de Programação** | ⭐⭐⭐⭐⭐ | ██████████ 95% | 🧠 |
+| **Python** | - | ░░░░░░░░░░░░░ 0% | 🐍 |
+| **JavaScript** | - |░░░░░░░░░░░░ 0% | 🔶 |
+| **HTML/CSS** | - |░░░░░░░░░░░░ 0% | 🎨 |
+| **Git/GitHub** | - |░░░░░░░░░░░░ 0% | 🔀 |
+| **SQL** | - | ░░░░░░░░░░░░░░░ 0 % | 🗄️ |
+| **React** | - | ░░░░░░░░░░░░░░░ 0% | ⚛️ |
+| **Lógica de Programação** | - | ░░░░░░░░░░░░░░0% | 🧠 |
 
 ---
 
 ## 🏆 Conquistas Desbloqueadas
 
 ### 🥇 Nível 1: Iniciante (0-2000 XP)
-- ✅ Primeiro Repositório Criado
-- ✅ Primeiro Commit no GitHub
-- ✅ 5 Repositórios Públicos
-- ✅ Primeiro README.md
+- 🔄 Primeiro Repositório Criado
+- 🔄 Primeiro Commit no GitHub
+- 🔄 5 Repositórios Públicos
+- 🔄 Primeiro README.md
 
 ### 🥈 Nível 2: Aprendiz (2000-5000 XP)
-- ✅ Primeiro Pull Request
-- ✅ 10 Repositórios
-- ✅ 100 Commits
-- ✅ Documentação Completa
+- 🔄 Primeiro Pull Request
+- 🔄 10 Repositórios
+- 🔄 100 Commits
+- 🔄 Documentação Completa
 - 🔄 Em Progresso: 50 Estrelas
 
 ### 🥉 Nível 3: Intermediário (5000-10000 XP)
@@ -81,10 +81,8 @@ XP: 8,500 / 10,000
 
 | Curso | Plataforma | Status | Data |
 |-------|-----------|--------|------|
-| Técnico em Informática | Minha Escola | 📚 Em Andamento | 2024-2026 |
-| Python Básico | Coursera | ✅ Completo | 2024 |
-| Git & GitHub | YouTube | ✅ Completo | 2024 |
-| HTML/CSS Avançado | freeCodeCamp | 📚 Em Andamento | 2024 |
+| Técnico em Informática | Senac-MG | 📚 Em Andamento | 2026- |
+
 
 ---
 
@@ -119,7 +117,7 @@ XP: 8,500 / 10,000
 
 ### ⭐ Se você gostou, deixe uma estrela! ⭐
 
-**Última atualização**: 07 de Agosto, 2024
-"Cada commit é um passo mais perto de meus objetivos! 🚀"
+**Última atualização**: 07 de Agosto, 2026
+"Cada meta alcançada é um passo mais perto de meus objetivos! 🚀"
 
 </div>
