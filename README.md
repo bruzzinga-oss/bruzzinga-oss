@@ -12,44 +12,43 @@
 
 ### 🎮 Nível Geral
 ```
-████████░░ 80% - Iniciante Avançado
-XP: 8,500 / 10,000
+███░░░░░░░░ 25% - Aprendiz 
+XP: 2,500 / 10,000
 ```
-
-### 💡 Habilidades Técnicas
-
-| Habilidade | Nível | Progresso | Badge |
-|-----------|-------|-----------|-------|
-| **Python** | ⭐⭐⭐⭐ | ████████░░ 80% | 🐍 |
-| **JavaScript** | ⭐⭐⭐ | ██████░░░░ 60% | 🔶 |
-| **HTML/CSS** | ⭐⭐⭐⭐ | ████████░░ 80% | 🎨 |
-| **Git/GitHub** | ⭐⭐⭐⭐ | ████████░░ 85% | 🔀 |
-| **SQL** | ⭐⭐⭐ | ██████░░░░ 65% | 🗄️ |
-| **React** | ⭐⭐ | ████░░░░░░ 40% | ⚛️ |
-| **Lógica de Programação** | ⭐⭐⭐⭐⭐ | ██████████ 95% | 🧠 |
-
----
-
-## 🏆 Conquistas Desbloqueadas
+## 🏆 Conquistas Desbloqueadas Componentes do Curso Senac
 
 ### 🥇 Nível 1: Iniciante (0-2000 XP)
-- ✅ Primeiro Repositório Criado
-- ✅ Primeiro Commit no GitHub
-- ✅ 5 Repositórios Públicos
-- ✅ Primeiro README.md
+- ✅ UC1 - Planejar e Executar a montagem de Computadores
+- ✅ UC2 - Planejar e Executar a instalação de Hardware e Software para computadores
+- ✅ UC3 - Planejar e Executar a manutenção de Computadores
+- ✅ UC4 - Projeto Integrador Assistente de Suporte em Manutenção de Computadores
 
 ### 🥈 Nível 2: Aprendiz (2000-5000 XP)
-- ✅ Primeiro Pull Request
-- ✅ 10 Repositórios
-- ✅ 100 Commits
-- ✅ Documentação Completa
-- 🔄 Em Progresso: 50 Estrelas
+- ✅ UC5 - Planejar e Executar a instalação de redes Locais de Computadores
+- 🔄 UC6 - Planejar e executar a manutenção de redes locais de computadores
+- 🔄 UC7 - Planejar e executar a instalação, a configuração e o monitoramento de sistemas operacionais de redes locais (servidores)
+- 🔄 UC8 - Projeto Integrador Assistente de Operação de Redes de Computadores 
+- 🔄 UC9 - Desenvolver algoritmos 
 
 ### 🥉 Nível 3: Intermediário (5000-10000 XP)
-- 🔄 Contribuição em Projeto Open Source
-- 🔄 1º Projeto Full-Stack
-- 🔄 100 Estrelas Recebidas
-- 🔄 Mentor de Outro Iniciante
+- 🔄 UC10 - Desenvolver banco de dados 
+- 🔄 UC11 - Executar os processos de codificação, manutenção e documentação de aplicativos computacionais para desktop 
+- 🔄 UC12 - Executar os processos de codificação, manutenção e documentação de aplicativos computacionais para internet
+- 🔄 UC13 - Executar os processos de codificação, manutenção e documentação de aplicativos computacionais para mobile
+  
+### 💎 Nível 4: Avançado (10000-13000 XP)
+- 🔄 UC14 - Elaborar design de interação para aplicações web
+- 🔄 UC15 - Desenvolver e organizar elementos estruturais de sites
+- 🔄 UC16 - Projeto Integrador Assistente de Desenvolvimento de Aplicativos Computacionais 
+
+
+---
+### 🧠 Tecnologias que estou usando:
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,gmail,instagram,linkedin,linux,powershell,twitter,ubuntu,wordpress,discord" />
+</p>
+
 
 ---
 
@@ -57,29 +56,7 @@ XP: 8,500 / 10,000
 
 [![Avatar RPG](https://raw.githubusercontent.com/bruzzinga-oss/bruzzinga-oss/main/avatar.svg)](avatar.html)
 
-**Nível 1 - Iniciante** | Equipamento: ⚔️ Espada + 🛡️ Escudo
-
----
-
-## 📚 Meus Repositórios Principais
-
-### 🎯 **Projetos em Destaque**
-
-```
-📦 Linguagens & Frameworks
-├── 🐍 Python
-│   ├── Automação de Tarefas
-│   ├── Análise de Dados
-│   └── APIs REST
-├── 🌐 Web (HTML/CSS/JS)
-│   ├── Portfólio Pessoal
-│   ├── Mini Projetos Interativos
-│   └── Web Responsiva
-└── ⚛️ React & Frontend
-    ├── Todo App
-    ├── Dashboard
-    └── E-commerce
-```
+**Nível 2 - Aprendiz** | Equipamento: ⚔️ Espada + 🛡️ Escudo
 
 ---
 
@@ -87,21 +64,8 @@ XP: 8,500 / 10,000
 
 | Curso | Plataforma | Status | Data |
 |-------|-----------|--------|------|
-| Técnico em Informática | Minha Escola | 📚 Em Andamento | 2024-2026 |
-| Python Básico | Coursera | ✅ Completo | 2024 |
-| Git & GitHub | YouTube | ✅ Completo | 2024 |
-| HTML/CSS Avançado | freeCodeCamp | 📚 Em Andamento | 2024 |
+| Técnico em Informática | SENAC | 📚 Em Andamento | 2026 - |
 
----
-
-## 🌱 Próximos Objetivos
-
-- [ ] Aprender TypeScript
-- [ ] Dominar React Hooks
-- [ ] Criar projeto Full-Stack
-- [ ] Contribuir em 3 projetos Open Source
-- [ ] Alcançar 500 XP em Lógica de Programação
-- [ ] Deploy de aplicação em produção
 
 ---
 
@@ -116,9 +80,7 @@ XP: 8,500 / 10,000
 
 ## 📈 Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bruzzinga-oss&show_icons=true&theme=radical&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bruzzinga-oss&layout=compact&theme=radical)
+🚧 EM CONSTRUÇÃO 🚧
 
 ---
 
@@ -126,7 +88,7 @@ XP: 8,500 / 10,000
 
 ### ⭐ Se você gostou, deixe uma estrela! ⭐
 
-**Última atualização**: 07 de Agosto, 2024
+**Última atualização**: 07 de Agosto, 2026
 "Cada commit é um passo mais perto de meus objetivos! 🚀"
 
 **Acompanhe minha evolução gamificada!** 🎮✨
